@@ -4,7 +4,7 @@ This project involved using Coinbase API Keys and AWS (Lambda, CloudWatch, Event
 https://www.youtube.com/watch?v=OIcZjOlEYKw&list=PL-p_L_HbK7jX-gaykD-E8mTN2X4Yxc4Rd&index=5
 https://github.com/rhettre/coinbase-advancedtrade-python?tab=readme-ov-file
 
-My purpose in creating this post is to in fact show a condensed version of how I implemented this project myself. I in no way take any credit in creating or contributing to this project itself. I merely aim to showcase a few steps of the process that involved setting up this crypto automation trading system.
+My purpose in creating this post is to show a condensed version of how I implemented this project myself. I in no way take any credit in creating or contributing to this project itself. I merely aim to showcase a few steps of the process that involved setting up this crypto automation trading system.
 
 Step 1:
 Using API keys to connect a Coinbase account with AWS, we created a function that allowed for specific variables to be set such as crypto currency as well as buying and selling amount. 
