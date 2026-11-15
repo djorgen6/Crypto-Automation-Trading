@@ -1,28 +1,60 @@
-# Crypto-Automation-Trading
-This project involved using Coinbase API Keys and AWS (Lambda, CloudWatch, EventBridge) in order to create an automation that buys and sells crypto coins and currency. Variables such as crypto currency, buy amount, sell amount, and frequency (time of day, rate at which to execute) are all changeable variables that allow this project to showcase it's usefulness in many different ways. This project is based off of a tutorial created by Rhett Reisman and his original YouTube series on this project as well as it's actual GitHub documentation can be found below.
+# 🪙 Crypto Bot Project
 
-https://www.youtube.com/watch?v=OIcZjOlEYKw&list=PL-p_L_HbK7jX-gaykD-E8mTN2X4Yxc4Rd&index=5
-https://github.com/rhettre/coinbase-advancedtrade-python?tab=readme-ov-file
+An automated cryptocurrency trading project using the Coinbase API and AWS to schedule and execute cryptocurrency buy and sell orders.
 
-My purpose in creating this post is to show a condensed version of how I implemented this project myself. I in no way take any credit in creating or contributing to this project itself. I merely aim to showcase a few steps of the process that involved setting up this crypto automation trading system.
+## About the Project
 
-Step 1:
-Using API keys to connect a Coinbase account with AWS, we created a function that allowed for specific variables to be set such as crypto currency as well as buying and selling amount. 
+I worked on this project to explore cryptocurrency trading automation and gain experience working with APIs and AWS cloud services.
+
+The system connects a Coinbase account to AWS using API keys and allows users to customize variables such as the cryptocurrency being traded, purchase and selling amounts, and how frequently the automation runs.
+
+The goal is to automate parts of the trading process by allowing the system to execute orders based on configured conditions rather than requiring manual trades.
+
+## Technologies Used
+
+- **Python** – Trading logic and API integration.
+- **Coinbase Advanced Trade API** – Account connectivity and trade execution.
+- **AWS Lambda** – Runs the automated trading functions.
+- **Amazon EventBridge** – Schedules when trading functions execute.
+- **Amazon CloudWatch** – Monitoring and execution logs.
+
+## How It Works
+
+**Step 1: Connecting Coinbase to AWS**
+
+Coinbase API keys are used to connect an account with the AWS environment. The trading function allows variables such as cryptocurrency, purchase amount, and selling amount to be configured.
 
 <img width="1389" height="772" alt="Screenshot (766)" src="https://github.com/user-attachments/assets/f643ee8f-1985-4c10-a311-c82531afcbb4" />
 
+**Step 2: Configuring Automated Execution**
 
-Step 2: 
-Then we set the frequency at which these requests would occur. These requests could take place every day for example and buy a certain crypto when it fell below market value, and/or sell it again when it rose in price. This would allow anybody to ideally make profit from doing so and letting the automation handle these instances.
+AWS EventBridge is used to schedule when the trading functions run. Depending on the configured conditions and schedule, the system can check market prices and submit buy or sell orders.
 
 <img width="1896" height="739" alt="Screenshot (767)" src="https://github.com/user-attachments/assets/506092de-abfb-4f72-94ea-19352cc1da5e" />
 
+**Step 3: Viewing Transactions**
 
-Step 3: 
-After the code in AWS was executed, and a buy or sell order was placed, a user was now able to see the transaction that took place within their Coinbase account by navigating over to the 'Orders' tab.
+Once the AWS function executes and submits an order, the transaction can be viewed by navigating to the Orders section of the connected Coinbase account.
 
 <img width="1920" height="767" alt="Screenshot (768)" src="https://github.com/user-attachments/assets/82ce7a90-2dc8-4881-ac67-0d0cdf36080f" />
 
+## Original Tutorial & Credit
 
-Result:
-After following the original creator's work on this project, there was now an automated system in place that could buy and sell crypto currency based on what it's current price was as well as what the functions frequency was set at in order to let the bot trade crypto to make a profit.
+This project was based on a tutorial series created by **Rhett Reisman**. I followed his walkthrough to learn how to configure and implement the trading automation using Coinbase and AWS.
+
+The original concept and project belong to their respective creator. My purpose in showcasing this project is to document my implementation experience and highlight the technologies and processes involved.
+
+- [@rhettreisman](https://www.youtube.com/watch?v=OIcZjOlEYKw&list=PL-p_L_HbK7jX-gaykD-E8mTN2X4Yxc4Rd&index=5)
+- [@rhettre](https://github.com/rhettre/coinbase-advancedtrade-python)
+
+## Purpose & Takeaways
+
+This project gave me practical experience with API integration, AWS cloud infrastructure, serverless computing, and scheduled automation.
+
+It was a good opportunity to see how different cloud services can work together to automate tasks and interact with external platforms.
+
+**Note:** Automated trading does not guarantee profits. Cryptocurrency markets are volatile, and actual results depend on market conditions, trading fees, execution, and the configured strategy.
+
+---
+
+**Developed by Daniel Jorgensen**
